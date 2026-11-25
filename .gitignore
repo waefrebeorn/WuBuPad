@@ -2,3 +2,6 @@ build/
 build-san/
 *.o
 ref/
+*.d
+*.a
+*.bin
